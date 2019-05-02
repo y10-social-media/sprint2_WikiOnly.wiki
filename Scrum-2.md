@@ -1,4 +1,4 @@
-This is a progress report by the end of Scrum 1 
+This is a progress report at the end of Scrum 1 
  
 # User Stories
 
