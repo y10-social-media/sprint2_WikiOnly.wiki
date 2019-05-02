@@ -1,1 +1,1 @@
-Welcome to the sprint2 wiki!
+Welcome to to our 2nd Social Media Sprint
