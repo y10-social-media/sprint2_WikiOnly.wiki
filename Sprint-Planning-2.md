@@ -9,4 +9,4 @@ Welcome to our Second phase of planning our social media application using the A
 # Burndown Chart
 ![](https://i.postimg.cc/526NXsgz/Sprint-planning-2.png)
 
-# Sprint Reflection
+# Sprint Planning Reflection
