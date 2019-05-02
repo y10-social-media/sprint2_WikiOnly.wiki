@@ -7,6 +7,7 @@ Welcome to our Second phase of planning our social media application using the A
 4. As a web developer, I want pages full of content that would work as intended.
 
 # Burndown Chart
+Our progress by the end of the Sprint Planning phase;)
 ![](https://i.postimg.cc/526NXsgz/Sprint-planning-2.png)
 
 # Sprint Planning Reflection
