@@ -19,4 +19,4 @@ This is a progress report at the end of Scrum 1
 
 # Scrum Reflection
 
-Today we have received our marks for the presentation and we are happy with the results. We got 87%, which is a good grade but after reading the comment left by Mr.Hoel we found what we should focus on and how to improve it. We couldn't achieve anything today because it was a P3 and we have spent the majority of the class time on discussing the results with classmates. But we know what our next innovation will be and we are excited about the next Sprint.
+Today we have received our marks for the presentation and we are happy with the results. We got 87%, which is a good grade but after reading the comment left by Mr.Hoel we found what we should focus on and how to improve it. We couldn't achieve anything today because it was a P3 and we have spent the majority of the class time on discussing the results with classmates. After discussing it with our classmates we know what mistakes were most common (demo was too quick, presentation too long) and are working to fix them. But we know what our next innovation will be and we are excited about the next Sprint.
