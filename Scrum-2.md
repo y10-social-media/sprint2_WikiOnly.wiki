@@ -10,7 +10,7 @@ This is a progress report at the end of Scrum 2
 6. As a programmer, I want all chats to be in one database
 
 # Burndown Chart
-![](https://i.postimg.cc/rsHPFQx1/Screen-Shot-2019-05-06-at-1-28-30-PM.png)
+![](https://i.postimg.cc/ZYgGHRht/Screen-Shot-2019-05-16-at-1-58-23-PM.png)
 
 # Daily Goals
 
