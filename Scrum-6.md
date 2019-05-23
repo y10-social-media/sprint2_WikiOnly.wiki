@@ -16,7 +16,10 @@ This is a progress report at the end of Scrum 6
 # Daily Goals
 
 1. Connect all of the chats
-2. 
+2. Embed videos (youtube)
+3. Favorite Sports Database
+4. Likes/Followers?
+
 # Scrum Reflection
 
-This Scrum was probably the most challenging out of all we had. We tried to make the name that we edit in our profile settings to show up in the main chat but we couldn't achieve it. We worked on it the whole class, watched tutorials but still failed. The problem is that whenever we log in to our main chat the "newName" variable gets deleted from the database. We still believe that we are capable of achieving it so we will not give up and keep working hard. If we focus our attention on this issue this could be one of the best humblebrags we have. Guclu and I plan on working on the code during the long weekend as it is only 2 scrums left.
+Our last scrum went very well, we polished our site and made it more presentable. We have added a feature that allows to playback youtube videos in the chat. We haven't finished connecting all of the chats into one project but we are on our way of finishing it. Looking back to our website after the first Sprint one we came up with the conclusion that we had made more progress when compared to the previous Sprint. If in our previous Sprint the only thing that stood out was the inclusion of Iframe. Meanwhile, in this Sprint we have added We are very proud of the work we have done during this project and we believe that it truly shows all of the skills we have learned during this course.
