@@ -21,4 +21,4 @@ This is a progress report at the end of Scrum 5
 
 # Scrum Reflection
 
-We were able to 
+We were finally able to make the custom nicknames be shown in the main chats so the other users could see them as well. We were the first ones to come up with this idea and we are very proud of this fact. Now we got that out of the way we could use the newly gained skills in other the areas of web development. Next, we plan to connect all of the databases into a single project by using if statements. After, if we have time we want the user's favorite sports to be shown next to their messages. We are very proud of the work we have done and we are looking forward to our next final scrum.
