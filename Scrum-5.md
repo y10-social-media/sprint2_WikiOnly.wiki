@@ -9,7 +9,7 @@ This is a progress report at the end of Scrum 5
 5. As a programmer, I want all chats to be in one database
 6. As a user, I want to have my own profile page that I can edit.**(DONE)**
 # Burndown Chart
-![](https://i.postimg.cc/rsHPFQx1/Screen-Shot-2019-05-06-at-1-28-30-PM.png)
+![](https://i.postimg.cc/qqDRBjM2/S5.png)
 
 # Daily Goals
 
