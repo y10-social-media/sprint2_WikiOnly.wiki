@@ -10,7 +10,7 @@ This is a progress report at the end of Scrum 6
 6. As a user, I want to have my own profile page that I can edit.**(DONE)**
 
 # Burndown Chart
-![](https://i.postimg.cc/rsHPFQx1/Screen-Shot-2019-05-06-at-1-28-30-PM.png)
+![](https://i.postimg.cc/28J6PctD/S6.png)
 
 # Daily Goals
 
